@@ -75,6 +75,17 @@ If the brief is missing a critical fact, ask one focused question. Otherwise mak
 
 The framework is platform-agnostic. Claude can load `SKILL.md` as a Skill when placed in the appropriate Skills directory. Other assistants can use it as a system/project instruction or as the source text for the universal prompt.
 
+
+## Creative production toolchain
+
+This repository now includes a production-tool router and setup guide:
+
+- `.agents/skills/creative-production/SKILL.md`: routes video work to the right production engine.
+- `docs/creative-toolchain.md`: install commands, compatibility notes, licensing boundaries and workspace layout.
+- `AGENTS.md`: instructions for coding agents using this repository.
+
+The repo remains the storytelling OS. Create a separate production workspace for Remotion/GSAP runtime dependencies rather than installing a large video stack at the root. See [Creative Toolchain Integration](docs/creative-toolchain.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
